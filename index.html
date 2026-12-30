@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>건강, 식단, 운동 비교 노트 — 공식 스펙, 가격으로 한 장 비교</title>
+  <meta name="description" content="건강, 식단, 운동에 필요한 제품을 공식 스펙과 판매가로 대조해 한 장에 정리하는 비교 노트. 닭가슴살(1호)부터 마그네슘(5호)까지 식단, 음료, 영양제, 회복, 홈트 3개 카테고리 5편.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://logusnaro.github.io/health-fit-picks/">
+  <meta name="theme-color" content="#047857">
+  <meta name="author" content="건강, 식단, 운동 비교 노트">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="assets/style.css?v=1">
+  <style>
+    .cat-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 8px; }
+    .cat-btn { font: inherit; font-size: .86rem; font-weight: 700; color: var(--ink-soft); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; cursor: pointer; transition: background .15s ease, color .15s ease, border-color .15s ease; }
+    .cat-btn:hover { border-color: #bfe0d3; color: var(--brand-dark); }
+    .cat-btn.is-active { background: var(--brand); border-color: var(--brand); color: #fff; }
+    .cat-status { margin: 0 4px 14px; font-size: .82rem; color: var(--muted); font-weight: 600; }
+    .post-card[hidden] { display: none; }
+  </style>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="건강, 식단, 운동 비교 노트">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="건강, 식단, 운동 비교 노트 — 공식 스펙, 가격으로 한 장 비교">
+  <meta property="og:description" content="건강, 식단, 운동에 필요한 제품을 공식 스펙과 판매가로 대조해 한 장에 정리하는 비교 노트. 1호 닭가슴살부터 5호 마그네슘까지 총 5편.">
+  <meta property="og:url" content="https://logusnaro.github.io/health-fit-picks/">
+  <meta property="og:image" content="https://logusnaro.github.io/health-fit-picks/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="건강, 식단, 운동 비교 노트 — 닭가슴살, 프로틴 음료, 마사지건, rTG 오메가3, 마그네슘 비교">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="건강, 식단, 운동 비교 노트">
+  <meta name="twitter:description" content="건강, 식단, 운동에 필요한 제품을 공식 스펙과 판매가로 대조해 한 장에 정리하는 비교 노트.">
+  <meta name="twitter:image" content="https://logusnaro.github.io/health-fit-picks/assets/og-cover.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://logusnaro.github.io/health-fit-picks/#website",
+      "url": "https://logusnaro.github.io/health-fit-picks/",
+      "name": "건강, 식단, 운동 비교 노트",
+      "description": "건강, 식단, 운동에 필요한 제품을 공식 스펙과 판매가로 대조해 한 장에 정리하는 비교 노트.",
+      "inLanguage": "ko-KR"
+    },
+    {
+      "@type": "ItemList",
+      "name": "비교 노트 목록",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://logusnaro.github.io/health-fit-picks/posts/magnesium-2026.html",
+          "name": "마그네슘 4종 비교 (아임비타 마그네슘, 안국건강 안심 마그네슘, 나우푸드 350mg, 솔가 마그네슘 위드 B6)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://logusnaro.github.io/health-fit-picks/posts/rtg-omega3-2026.html",
+          "name": "rTG 오메가3 4종 비교 (부부, 임산부 겸용) (프로메가 알티지 트리플S, 안국건강 아이메가, GNC 셀렉트, 나우푸드 rTG)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://logusnaro.github.io/health-fit-picks/posts/massage-gun-2026.html",
+          "name": "마사지건 4종 비교 (테라건 프라임 6세대, 하이퍼볼트 3 프로, 제스파 바디볼트, 샤오미 미니 마사지건 2)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://logusnaro.github.io/health-fit-picks/posts/protein-drink-2026.html",
+          "name": "프로틴, 단백질 음료 4종 비교 (마이프로틴 임팩트 웨이, 칼로바이 파워쉐이크 20g, 더:단백 드링크, 셀렉스 프로틴)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://logusnaro.github.io/health-fit-picks/posts/chicken-breast-2026.html",
+          "name": "닭가슴살 4종 비교 (맛있닭 스팀, 허닭 스팀, 바르닭 스팀 5종, 한끼통살 스팀 오리지널)"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="건강, 식단, 운동 비교 노트 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.2-5 3.6 10 2.4-6 1.6 1H21"/></svg>
+        </span>
+        <span>
+          건강, 식단, 운동 비교 노트
+          <small>공식 스펙, 가격으로 한 장 비교</small>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="주요 메뉴">
+        <a href="#notes">비교 노트</a>
+        <a href="#principles">원칙</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker"><span class="dot" aria-hidden="true"></span>광고 0개, 직접 조사한 건강, 식단, 운동 비교</p>
+        <h1>건강, 식단, 운동,<br><span class="accent">한 장</span>으로 비교합니다</h1>
+        <p class="lead">공식 스펙과 판매가를 같은 기준으로 나란히 놓고, 내 식단과 운동 루틴에 맞는 선택지를 정리하는 비교 노트입니다. 100g당 단가와 1일 단가처럼 실제로 비교해야 하는 기준을 먼저 봅니다. 가격은 조회 기준일을 밝히고, 과장 없이 확인된 것만 적습니다.</p>
+        <ul class="hero-points">
+          <li>✓ 공식 스펙, 판매가 대조</li>
+          <li>✓ 100g당, 1일 단가 기준</li>
+          <li>✓ 사용 후기와 리서치 구분</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="notes" aria-labelledby="notes-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="notes-title">최신 비교 노트</h2>
+          <p class="hint">새 글이 올라오면 이곳 맨 위에 추가됩니다, 1호~5호</p>
+        </div>
+
+        <div class="search-box" role="search">
+          <input type="search" id="search-input" class="search-input" placeholder="모델명, 브랜드, 품목 검색..." aria-label="비교 노트 검색" autocomplete="off" enterkeyhint="search">
+          <button type="button" id="search-clear" class="search-clear" aria-label="검색어 초기화" hidden>초기화</button>
+        </div>
+        <p class="search-hint" id="search-hint">예: 닭가슴살, 프로틴, 마사지건, 오메가3, 마그네슘</p>
+
+        <p class="search-empty" id="search-empty" hidden>검색 결과가 없습니다. 다른 키워드로 검색해 보세요.</p>
+        <div class="cat-filter" role="group" aria-label="카테고리 필터">
+          <button type="button" class="cat-btn is-active" data-cat="all" data-label="전체" aria-pressed="true">전체 5</button>
+          <button type="button" class="cat-btn" data-cat="diet" data-label="식단, 음료" aria-pressed="false">식단, 음료 2</button>
+          <button type="button" class="cat-btn" data-cat="supplement" data-label="영양제" aria-pressed="false">영양제 2</button>
+          <button type="button" class="cat-btn" data-cat="recovery" data-label="회복, 홈트" aria-pressed="false">회복, 홈트 1</button>
+        </div>
+        <p class="cat-status" id="cat-status" aria-live="polite">전체 5편</p>
+
+        <!-- 글 카드 5 — 5호, 마그네슘 4종 비교 -->
+        <a class="post-card" data-search="5호, 마그네슘 마그네슘 영양제 마그네슘 4종 비교 하루 마그네슘 180~400mg, 1일 221~774원, 산화/수산화/쌀발효 형태와 상한섭취량(350mg)까지. 아임비타 마그네슘 안국건강 안심 마그네슘 나우푸드 350mg 솔가 마그네슘 위드 b6 마그네슘 마그네슘추천 눈떨림 눈밑떨림 피로회복 아임비타 안국건강 나우푸드 솔가 건강기능식품" href="posts/magnesium-2026.html" data-cat="supplement">
+          <div class="cover">
+            <img src="assets/img/cover-magnesium.jpg?v=1" alt="마그네슘 4종 비교 4종 실물 제품 사진 비교 — 아임비타 마그네슘, 안국건강 안심 마그네슘, 나우푸드 350mg, 솔가 마그네슘 위드 B6" width="1200" height="675" loading="eager">
+          </div>
+          <div class="body">
+            <div class="post-meta">
+              <span class="badge">5호, 마그네슘</span>
+              <time datetime="2026-12-30">2026-12-30 업데이트</time>
+              <span>가격 조회 2026-12-30</span>
+            </div>
+            <h3>마그네슘 4종 비교</h3>
+            <p class="excerpt">하루 마그네슘 180~400mg, 1일 221~774원, 산화/수산화/쌀발효 형태와 상한섭취량(350mg)까지.</p>
+            <ul class="chips" aria-label="비교 모델">
+              <li>아임비타 마그네슘</li>
+              <li>안국건강 안심 마그네슘</li>
+              <li>나우푸드 350mg</li>
+              <li>솔가 마그네슘 위드 B6</li>
+            </ul>
+            <span class="more">비교표 보러 가기</span>
+          </div>
+        </a>
+
+        <!-- 글 카드 4 — 4호, rTG 오메가3 4종 비교 (부부, 임산부 겸용) -->
+        <a class="post-card" data-search="4호, rtg 오메가3 rtg 오메가3 영양제 rtg 오메가3 4종 비교 (부부, 임산부 겸용) 1일 epa+dha 600~900mg, 캡슐 440~1,180mg, 1일 430~2,000원, 산패 관리와 포장까지 비교. 프로메가 알티지 트리플s 안국건강 아이메가 gnc 셀렉트 나우푸드 rtg rtg오메가3 알티지오메가3 오메가3추천 프로메가 안국건강 gnc 나우푸드 epa dha 건강기능식품" href="posts/rtg-omega3-2026.html" data-cat="supplement" style="margin-top:22px">
+          <div class="cover">
+            <img src="assets/img/cover-rtg-omega3.jpg?v=1" alt="rTG 오메가3 4종 비교 (부부, 임산부 겸용) 4종 실물 제품 사진 비교 — 프로메가 알티지 트리플S, 안국건강 아이메가, GNC 셀렉트, 나우푸드 rTG" width="1200" height="675" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="post-meta">
+              <span class="badge">4호, rTG 오메가3</span>
+              <time datetime="2026-12-30">2026-12-30 업데이트</time>
+              <span>가격 조회 2026-12-30</span>
+            </div>
+            <h3>rTG 오메가3 4종 비교 (부부, 임산부 겸용)</h3>
+            <p class="excerpt">1일 EPA+DHA 600~900mg, 캡슐 440~1,180mg, 1일 430~2,000원, 산패 관리와 포장까지 비교.</p>
+            <ul class="chips" aria-label="비교 모델">
+              <li>프로메가 알티지 트리플S</li>
+              <li>안국건강 아이메가</li>
+              <li>GNC 셀렉트</li>
+              <li>나우푸드 rTG</li>
+            </ul>
+            <span class="more">비교표 보러 가기</span>
+          </div>
+        </a>
+
+        <!-- 글 카드 3 — 3호, 마사지건 4종 비교 -->
+        <a class="post-card" data-search="3호, 마사지건 마사지건 회복, 홈트 마사지건 4종 비교 진폭 6~16mm, 무게 350g~1.13kg, 배터리 최대 4시간, 68,800~569,000원 공개가 비교. 테라건 프라임 6세대 하이퍼볼트 3 프로 제스파 바디볼트 샤오미 미니 마사지건 2 마사지건 마사지건추천 테라건 하이퍼볼트 제스파 샤오미 마사지건비교 운동회복 근육마사지 홈케어" href="posts/massage-gun-2026.html" data-cat="recovery" style="margin-top:22px">
+          <div class="cover">
+            <img src="assets/img/cover-massage-gun.jpg?v=1" alt="마사지건 4종 비교 4종 실물 제품 사진 비교 — 테라건 프라임 6세대, 하이퍼볼트 3 프로, 제스파 바디볼트, 샤오미 미니 마사지건 2" width="1200" height="675" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="post-meta">
+              <span class="badge">3호, 마사지건</span>
+              <time datetime="2026-12-30">2026-12-30 업데이트</time>
+              <span>가격 조회 2026-12-30</span>
+            </div>
+            <h3>마사지건 4종 비교</h3>
+            <p class="excerpt">진폭 6~16mm, 무게 350g~1.13kg, 배터리 최대 4시간, 68,800~569,000원 공개가 비교.</p>
+            <ul class="chips" aria-label="비교 모델">
+              <li>테라건 프라임 6세대</li>
+              <li>하이퍼볼트 3 프로</li>
+              <li>제스파 바디볼트</li>
+              <li>샤오미 미니 마사지건 2</li>
+            </ul>
+            <span class="more">비교표 보러 가기</span>
+          </div>
+        </a>
+
+        <!-- 글 카드 2 — 2호, 프로틴, 단백질 음료 4종 비교 -->
+        <a class="post-card" data-search="2호, 프로틴, 단백질 음료 프로틴, 단백질 음료 식단, 음료 프로틴, 단백질 음료 4종 비교 1회당 단백질 12~23g, 당류 0.8~14g, 1회 단가 1,125~1,746원, 단백질 1g당 66~94원 비교. 마이프로틴 임팩트 웨이 칼로바이 파워쉐이크 20g 더:단백 드링크 셀렉스 프로틴 단백질음료 프로틴추천 마이프로틴 칼로바이 더단백 셀렉스 프로틴음료 단백질보충 헬스보충제 운동후음료" href="posts/protein-drink-2026.html" data-cat="diet" style="margin-top:22px">
+          <div class="cover">
+            <img src="assets/img/cover-protein-drink.jpg?v=1" alt="프로틴, 단백질 음료 4종 비교 4종 실물 제품 사진 비교 — 마이프로틴 임팩트 웨이, 칼로바이 파워쉐이크 20g, 더:단백 드링크, 셀렉스 프로틴" width="1200" height="675" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="post-meta">
+              <span class="badge">2호, 프로틴, 단백질 음료</span>
+              <time datetime="2026-12-30">2026-12-30 업데이트</time>
+              <span>가격 조회 2026-12-30</span>
+            </div>
+            <h3>프로틴, 단백질 음료 4종 비교</h3>
+            <p class="excerpt">1회당 단백질 12~23g, 당류 0.8~14g, 1회 단가 1,125~1,746원, 단백질 1g당 66~94원 비교.</p>
+            <ul class="chips" aria-label="비교 모델">
+              <li>마이프로틴 임팩트 웨이</li>
+              <li>칼로바이 파워쉐이크 20g</li>
+              <li>더:단백 드링크</li>
+              <li>셀렉스 프로틴</li>
+            </ul>
+            <span class="more">비교표 보러 가기</span>
+          </div>
+        </a>
+
+        <!-- 글 카드 1 — 1호, 닭가슴살 4종 비교 -->
+        <a class="post-card" data-search="1호, 닭가슴살 닭가슴살 식단, 음료 닭가슴살 4종 비교 100g당 1,619원부터 3,200원까지, 단백질 19~25g, 나트륨 290~530mg, 당류 1~3g을 한 표에. 맛있닭 스팀 허닭 스팀 바르닭 스팀 5종 한끼통살 스팀 오리지널 닭가슴살 닭가슴살추천 스팀닭가슴살 맛있닭 허닭 바르닭 한끼통살 랭킹닭컴 고단백식단 다이어트식단" href="posts/chicken-breast-2026.html" data-cat="diet" style="margin-top:22px">
+          <div class="cover">
+            <img src="assets/img/cover-chicken-breast.jpg?v=1" alt="닭가슴살 4종 비교 4종 실물 제품 사진 비교 — 맛있닭 스팀, 허닭 스팀, 바르닭 스팀 5종, 한끼통살 스팀 오리지널" width="1200" height="675" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="post-meta">
+              <span class="badge">1호, 닭가슴살</span>
+              <time datetime="2026-12-30">2026-12-30 업데이트</time>
+              <span>가격 조회 2026-12-30</span>
+            </div>
+            <h3>닭가슴살 4종 비교</h3>
+            <p class="excerpt">100g당 1,619원부터 3,200원까지, 단백질 19~25g, 나트륨 290~530mg, 당류 1~3g을 한 표에.</p>
+            <ul class="chips" aria-label="비교 모델">
+              <li>맛있닭 스팀</li>
+              <li>허닭 스팀</li>
+              <li>바르닭 스팀 5종</li>
+              <li>한끼통살 스팀 오리지널</li>
+            </ul>
+            <span class="more">비교표 보러 가기</span>
+          </div>
+        </a>
+
+        <p class="post-card-note">※ 이 사이트의 구매 버튼은 쿠팡 파트너스 활동 링크입니다. 1~5호 구매 링크는 준비 중(비활성)이며, 가격은 2026-12-30 조회 기준으로 변동될 수 있습니다.</p>
+      </div>
+    </section>
+
+    <section class="section" id="principles" aria-labelledby="principles-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="principles-title">이 사이트의 원칙</h2>
+        </div>
+        <ol class="principles">
+          <li>
+            <span class="num" aria-hidden="true">1</span>
+            <h3>확인된 사실만</h3>
+            <p>제조사, 공식몰 공개 스펙과 판매 정보를 대조해 적습니다. 직접 써 본 후기와 리서치 글은 분명히 구분합니다.</p>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">2</span>
+            <h3>단가와 기준일을 함께</h3>
+            <p>모든 가격에 조회 날짜를 붙이고, 100g당 단가와 1일 단가처럼 조건을 맞춰 비교합니다. 판매처와 재고에 따라 바뀌므로 구매 전 상세페이지 확인을 안내합니다.</p>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">3</span>
+            <h3>대가성과 건강 정보는 투명하게</h3>
+            <p>구매 버튼은 쿠팡 파트너스 활동 링크이며, 이에 따른 일정액의 수수료를 제공받습니다. 건강 정보는 의학적 조언이 아니며, 건강기능식품과 의료기기 아님 안내를 본문에 넣습니다. 광고 배너와 팝업은 넣지 않습니다.</p>
+          </li>
+        </ol>
+        <div class="health-notice">
+          <strong>꼭 알아 두세요.</strong> 4호 rTG 오메가3와 5호 마그네슘은 건강기능식품이며 질병의 예방이나 치료를 위한 의약품이 아닙니다. 3호 마사지건은 의료기기가 아닌 일반 생활 용품입니다. 1호 닭가슴살과 2호 프로틴 음료는 일반 식품입니다. 질환이 있거나 약을 복용 중인 분, 임산부와 수유부는 의사, 약사와 상담하세요.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="foot-brand">건강, 식단, 운동 비교 노트</p>
+      <p>공식 스펙과 판매가를 대조해 정리하는 건강, 식단, 운동 비교 리서치 사이트입니다. 제품을 직접 사용해 본 후기가 아닌 글에는 그 사실을 본문에 밝힙니다.</p>
+      <p class="foot-health">영양제(오메가3, 마그네슘)는 건강기능식품이며 질병의 예방이나 치료를 위한 의약품이 아닙니다. 마사지건은 의료기기가 아닌 일반 생활 용품입니다. 이 사이트의 정보는 의학적 조언이 아니며, 질환이 있거나 약을 복용 중인 분은 의사, 약사와 상담하세요.</p>
+      <p class="foot-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <nav aria-label="바닥글 메뉴">
+        <a href="./">홈</a>
+        <a href="posts/chicken-breast-2026.html">1호 닭가슴살 4종 비교</a>
+        <a href="posts/protein-drink-2026.html">2호 프로틴, 단백질 음료 4종 비교</a>
+        <a href="posts/massage-gun-2026.html">3호 마사지건 4종 비교</a>
+        <a href="posts/rtg-omega3-2026.html">4호 rTG 오메가3 4종 비교 (부부, 임산부 겸용)</a>
+        <a href="posts/magnesium-2026.html">5호 마그네슘 4종 비교</a>
+        <a href="#principles">원칙</a>
+      </nav>
+      <p class="foot-family">함께 보기: <a href="https://logusnaro.github.io/baby-home-picks/">살림, 육아 가전 비교 노트</a> / <a href="https://logusnaro.github.io/parent-benefit-2027/">2027 부모 지원금 계산기</a></p>
+      <p class="copy">© 2026 건강, 식단, 운동 비교 노트, 가격 및 스펙은 각 제조사, 판매처 공식 정보 기준이며, 조회 시점에 따라 달라질 수 있습니다.</p>
+    </div>
+  </footer>
+
+  <div class="partner-bar" role="note" aria-label="제휴 활동 고지">
+    <p>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  </div>
+  <script>
+    (function () {
+      var btns = Array.prototype.slice.call(document.querySelectorAll('.cat-btn'));
+      var cards = Array.prototype.slice.call(document.querySelectorAll('#notes .post-card'));
+      var status = document.getElementById('cat-status');
+      var input = document.getElementById('search-input');
+      var clearBtn = document.getElementById('search-clear');
+      var emptyMsg = document.getElementById('search-empty');
+      var activeCat = 'all';
+      function norm(s) { return (s || '').toLowerCase().replace(/\s+/g, ' ').trim(); }
+      function apply() {
+        var q = norm(input ? input.value : '');
+        var terms = q ? q.split(' ') : [];
+        var shown = 0;
+        cards.forEach(function (card) {
+          var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+          var hay = norm(card.getAttribute('data-search') + ' ' + card.textContent);
+          var qOk = terms.every(function (t) { return hay.indexOf(t) !== -1; });
+          if (catOk && qOk) { card.removeAttribute('hidden'); shown++; } else { card.setAttribute('hidden', ''); }
+        });
+        btns.forEach(function (b) {
+          var on = b.getAttribute('data-cat') === activeCat;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        var label = activeCat === 'all' ? '전체' : btns.filter(function (b) { return b.getAttribute('data-cat') === activeCat; })[0].getAttribute('data-label');
+        if (status) {
+          if (q) { status.textContent = '검색 결과 ' + shown + '편 (' + label + ')'; }
+          else { status.textContent = label + ' ' + shown + '편'; }
+        }
+        if (clearBtn) { clearBtn.hidden = !q; }
+        if (emptyMsg) { emptyMsg.hidden = !(q && shown === 0); }
+      }
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () { activeCat = b.getAttribute('data-cat'); apply(); });
+      });
+      if (input) {
+        input.addEventListener('input', apply);
+        input.addEventListener('search', apply);
+      }
+      if (clearBtn) {
+        clearBtn.addEventListener('click', function () { input.value = ''; apply(); input.focus(); });
+      }
+    })();
+  </script>
+</body>
+</html>
